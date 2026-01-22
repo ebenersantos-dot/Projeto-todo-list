@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
 
 :root {
-    --bg-darkmode: #000;
+    --bg-darkmode: #141F2F;
     --bg-lightmode: #E3E7EE;
 
-    --font-darkmode: #fff;
+    --font-darkmode: #B7B7B7;
     --font-lightmode: #263956;
 
-    --item-darkmode: #000;
+    --item-darkmode: #253956;
     --item-lightmode: #F7F5F5;
 
-    --check-darkmode: #000;
+    --check-darkmode: #182233;
     --check-lightmode: #d1d5db;
 }
 
@@ -58,6 +58,7 @@ input[type=text] {
     width: calc(100% - 20px);
     border: none;
     margin-bottom: 40px;
+    background-color: var(--item-lightmode);
 
 }
 
@@ -69,6 +70,7 @@ input[type=text] {
     padding: 10px;
     height: 45px;
     font-size: 22px;
+    border-bottom: solid #d1d5db;
 }
 
 input[type=checkbox] {
@@ -102,12 +104,62 @@ input[type=checkbox]:checked:after {
     transform: rotate(45deg);
     -webkit-transform: rotate(45deg);
     -ms-transform: rotate(45deg);
-    width: 10px;
+    width: 9px;
     height: 15px;
     display: block;
     position: absolute;
     top: 3px;
     bottom: 9px;
+    left: 9px;
 }
 
+.item-checked {
+    text-decoration: line-through;
+}
 
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--item-lightmode);
+    color: var(--font-lightmode);
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+.footer a {
+    margin: 0 5px;
+    text-decoration: none;
+    color: var(--font-lightmode);
+}
+
+.footer a:hover {
+    color: #8ac2fe;
+}
+
+.footer a.active {
+    color: #116ACC;
+}
+
+body.darkmode {
+    background-color: var(--bg-darkmode);
+}
+
+.darkmode .darkmode-toggle {
+    background-image: url('../images/sun.svg');
+    
+}
+
+darkmode input[type=text],
+.darkmode .input, 
+.darkmode .footer {
+    background-color: var(--item-darkmode);
+    color: var(--font-darkmode);
+}
+
+.darkmode input [type=checkbox]:before {
+    background-color: var(--check-darkmode);
+}
+
+.darkmode input [type=checkbox]:before {
+    background-color: #1e80ef;
+}
