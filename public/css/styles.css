@@ -120,10 +120,15 @@ input[type=checkbox]:checked:after {
 .footer {
     display: flex;
     justify-content: space-between;
+    text-align: center;
     background-color: var(--item-lightmode);
     color: var(--font-lightmode);
     padding: 20px 10px;
     font-size: 14px;
+}
+
+.footer div {
+    margin: 0, 5px;
 }
 
 .footer a {
@@ -152,7 +157,7 @@ body.darkmode {
 darkmode input[type=text],
 .darkmode .input, 
 .darkmode .footer {
-    background-color: var(--item-darkmode);
+    background-color: var(--bg-darkmode);
     color: var(--font-darkmode);
 }
 
@@ -160,6 +165,25 @@ darkmode input[type=text],
     background-color: var(--check-darkmode);
 }
 
-.darkmode input [type=checkbox]:before {
+.darkmode input [type=checkbox]:checked:before {
     background-color: #1e80ef;
 }
+
+.darkmode a {
+    color: var(--font-darkmode);
+}
+
+@media (max-width: 600px) {
+    div.container {
+        margin-top: 150px;
+        width: 90%;
+    }
+    .footer {
+        padding: 10px 0;
+        font-size: 10px;
+        gap: 6px;
+    }
+
+}
+
+
