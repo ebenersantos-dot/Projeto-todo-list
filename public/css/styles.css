@@ -1,1 +1,113 @@
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+
+:root {
+    --bg-darkmode: #000;
+    --bg-lightmode: #E3E7EE;
+
+    --font-darkmode: #fff;
+    --font-lightmode: #263956;
+
+    --item-darkmode: #000;
+    --item-lightmode: #F7F5F5;
+
+    --check-darkmode: #000;
+    --check-lightmode: #d1d5db;
+}
+
+body {
+    display: flex;
+    justify-content: space-around;
+    background-image: url("../images/header.png");
+    background-position: top;
+    background-repeat: no-repeat;
+    background-color: var(--bg-lightmode);
+    color: #fff;
+    font-family: 'Ubuntu', sans-serif;
+    margin: 0px;
+
+}
+
+.container {
+    margin-top: 230px;
+    width: 500px;
+
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    flex-grow: 0;
+}
+
+.darkmode-toggle {
+    width: 30px;
+    height: 30px;
+    background-image: url('../images/moon.svg');
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-grow: 0;
+}
+
+input[type=text] {
+    padding: 20px 10px;
+    font-size: 22px;
+    width: calc(100% - 20px);
+    border: none;
+    margin-bottom: 40px;
+
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    background-color: var(--item-lightmode);
+    color: var(--font-lightmode);
+    padding: 10px;
+    height: 45px;
+    font-size: 22px;
+}
+
+input[type=checkbox] {
+    width: 30px;
+    height: 30px;
+    margin: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+input[type=checkbox]:before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 0;
+    left: 0;
+    background-color: var(--check-lightmode);
+
+}
+
+input[type=checkbox]:checked:before {
+    background-color: #1e80ef;
+}
+
+input[type=checkbox]:checked:after {
+    content: "";
+    border: solid #fff;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    width: 10px;
+    height: 15px;
+    display: block;
+    position: absolute;
+    top: 3px;
+    bottom: 9px;
+}
+
+
